@@ -1,0 +1,10 @@
+{
+  "monthly_budget": 2000.0,
+  "categories": {
+    "Food": 500,
+    "Transportation": 300,
+    "Entertainment": 200,
+    "Shopping": 400,
+    "Bills": 600
+  }
+}

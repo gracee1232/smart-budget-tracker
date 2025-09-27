@@ -1,0 +1,206 @@
+[
+  {
+    "date": "2025-09-13 12:59",
+    "amount": 54.09,
+    "category": "Entertainment",
+    "description": "Concert"
+  },
+  {
+    "date": "2025-09-14 12:59",
+    "amount": 74.4,
+    "category": "Entertainment",
+    "description": "Movie"
+  },
+  {
+    "date": "2025-09-14 12:59",
+    "amount": 19.92,
+    "category": "Transportation",
+    "description": "Parking"
+  },
+  {
+    "date": "2025-09-14 12:59",
+    "amount": 54.06,
+    "category": "Transportation",
+    "description": "Car maintenance"
+  },
+  {
+    "date": "2025-09-15 12:59",
+    "amount": 92.92,
+    "category": "Bills",
+    "description": "Rent"
+  },
+  {
+    "date": "2025-09-15 12:59",
+    "amount": 248.48,
+    "category": "Bills",
+    "description": "Phone"
+  },
+  {
+    "date": "2025-09-15 12:59",
+    "amount": 283.92,
+    "category": "Bills",
+    "description": "Insurance"
+  },
+  {
+    "date": "2025-09-16 12:59",
+    "amount": 64.68,
+    "category": "Transportation",
+    "description": "Car maintenance"
+  },
+  {
+    "date": "2025-09-17 12:59",
+    "amount": 39.29,
+    "category": "Other",
+    "description": "Emergency"
+  },
+  {
+    "date": "2025-09-18 12:59",
+    "amount": 44.71,
+    "category": "Food",
+    "description": "Coffee"
+  },
+  {
+    "date": "2025-09-18 12:59",
+    "amount": 36.94,
+    "category": "Entertainment",
+    "description": "Concert"
+  },
+  {
+    "date": "2025-09-19 12:59",
+    "amount": 11.59,
+    "category": "Other",
+    "description": "Miscellaneous"
+  },
+  {
+    "date": "2025-09-19 12:59",
+    "amount": 158.0,
+    "category": "Shopping",
+    "description": "Electronics"
+  },
+  {
+    "date": "2025-09-19 12:59",
+    "amount": 12.93,
+    "category": "Transportation",
+    "description": "Gas"
+  },
+  {
+    "date": "2025-09-20 12:59",
+    "amount": 25.42,
+    "category": "Transportation",
+    "description": "Uber"
+  },
+  {
+    "date": "2025-09-20 12:59",
+    "amount": 29.51,
+    "category": "Food",
+    "description": "Coffee"
+  },
+  {
+    "date": "2025-09-20 12:59",
+    "amount": 59.66,
+    "category": "Entertainment",
+    "description": "Netflix"
+  },
+  {
+    "date": "2025-09-21 12:59",
+    "amount": 23.19,
+    "category": "Food",
+    "description": "Coffee"
+  },
+  {
+    "date": "2025-09-21 12:59",
+    "amount": 88.38,
+    "category": "Other",
+    "description": "Emergency"
+  },
+  {
+    "date": "2025-09-22 12:59",
+    "amount": 48.88,
+    "category": "Entertainment",
+    "description": "Movie"
+  },
+  {
+    "date": "2025-09-23 12:59",
+    "amount": 67.72,
+    "category": "Transportation",
+    "description": "Car maintenance"
+  },
+  {
+    "date": "2025-09-23 12:59",
+    "amount": 96.14,
+    "category": "Bills",
+    "description": "Electricity"
+  },
+  {
+    "date": "2025-09-24 12:59",
+    "amount": 77.36,
+    "category": "Shopping",
+    "description": "Home goods"
+  },
+  {
+    "date": "2025-09-24 12:59",
+    "amount": 69.46,
+    "category": "Transportation",
+    "description": "Gas"
+  },
+  {
+    "date": "2025-09-25 12:59",
+    "amount": 37.59,
+    "category": "Shopping",
+    "description": "Electronics"
+  },
+  {
+    "date": "2025-09-25 12:59",
+    "amount": 66.69,
+    "category": "Entertainment",
+    "description": "Concert"
+  },
+  {
+    "date": "2025-09-26 12:59",
+    "amount": 49.18,
+    "category": "Transportation",
+    "description": "Parking"
+  },
+  {
+    "date": "2025-09-27 12:59",
+    "amount": 105.17,
+    "category": "Shopping",
+    "description": "Clothes"
+  },
+  {
+    "date": "2025-09-27 12:59",
+    "amount": 51.3,
+    "category": "Other",
+    "description": "Repair"
+  },
+  {
+    "date": "2025-09-27 12:59",
+    "amount": 26.87,
+    "category": "Food",
+    "description": "Restaurant"
+  },
+  {
+    "date": "2025-09-27 00:00",
+    "amount": 100.0,
+    "category": "\ud83c\udfac Entertainment",
+    "description": "movie"
+  },
+  {
+    "date": "2025-09-27 00:00",
+    "amount": 300.0,
+    "category": "\ud83d\udecd\ufe0f Shopping",
+    "description": "footwear"
+  },
+  {
+    "date": "2025-09-27 14:22",
+    "amount": 100.0,
+    "category": "\ud83d\udecd\ufe0f Shopping",
+    "description": "footwear"
+  },
+  {
+    "date": "2025-09-27 14:37",
+    "amount": 34.0,
+    "category": "\ud83d\ude97 Transportation",
+    "description": "auto"
+  }
+]
